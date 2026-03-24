@@ -1,3 +1,3 @@
 ﻿# TechUB
-This is created as a project
+This was created as a project
 
